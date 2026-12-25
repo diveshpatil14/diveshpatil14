@@ -1,5 +1,22 @@
-# 💫 About Me:
-I am a Data Analyst with a strong foundation in Python, SQL, Power BI, and machine learning,<br>currently pursuing an MSc in Data Analytics at the National College of Ireland, Dublin.<br>My experience includes building end-to-end analytical pipelines, performing exploratory <br>data analysis, applying statistical and machine learning models, and delivering actionable<br>insights through dashboards and data-driven reports. I have worked on real-world projects<br>across energy consumption analysis, financial metrics evaluation, and predictive modeling,<br>including a published research project with high model accuracy. I am particularly focused<br>on transforming complex, unstructured data into clear, business-relevant insights and am <br>actively seeking graduate or junior data analyst roles in consulting, finance, or <br>technology-driven organizations.
+# 💫 About Me
+
+Data Analyst | MSc Data Analytics | Python | SQL | Power BI
+
+I am a Data Analytics postgraduate from the National College of Ireland, Dublin, with a strong technical foundation in statistical analysis, business intelligence, machine learning, and data-driven problem-solving.
+
+I specialise in transforming complex datasets into actionable business insights through end-to-end analytical workflows, predictive modelling, and interactive data visualisation.
+
+My project portfolio spans energy consumption analytics, financial performance analysis, and machine learning, including published research in predictive modelling.
+
+**Core Competencies:**
+- Data Analysis & Exploratory Data Analysis (EDA)
+- Python, SQL & Power BI
+- Data Cleaning, Transformation & ETL
+- Statistical Analysis & Machine Learning
+- Business Intelligence & KPI Reporting
+- Data Visualisation & Business Insights
+
+Currently seeking Data Analyst and Business Intelligence opportunities where I can leverage my technical capabilities and analytical mindset to drive measurable business value.
 
 
 ## 🌐 Socials:
